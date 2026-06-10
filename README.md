@@ -12,11 +12,11 @@ com interface colorida em português e relatórios completos em HTML, JSON e CSV
 > - Marco Civil da Internet nº **12.965/2014**
 
 ---
-
+f
 ## 📦 Instalação
 
 ```bash
-git clone <repo> wphunter
+git clone https://github.com/Kalyel473/wphunte.git
 cd wphunter
 pip install -r requirements.txt
 ```
